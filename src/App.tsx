@@ -64,7 +64,7 @@ export default function App() {
             <span className="hidden text-xs text-stone-400 sm:inline">
               verified with{" "}
               <a
-                href="https://lemmascript.com"
+                href="https://lemmascript.org"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-stone-500 underline-offset-2 hover:text-stone-800 hover:underline"
